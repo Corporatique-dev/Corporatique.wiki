@@ -7,4 +7,4 @@ The [javadoc] is also available.
 Get the lasted release by clicking on the **Download ZIP** Button
 
 [corpoplugins]:https://github.com/Corporatique-dev/Corpoplugins
-[javadoc]:https://Corporatique-dev.github.com/Corporatique
+[javadoc]:https://Corporatique-dev.github.com/Corporatique/javadoc
